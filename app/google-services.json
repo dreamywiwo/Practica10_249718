@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "876576669086",
+    "project_id": "practica8-750da",
+    "storage_bucket": "practica8-750da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:876576669086:android:1acee9e26271a05078aa8f",
+        "android_client_info": {
+          "package_name": "mx.arevolution.practica10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBa7QI2qlF2xzVNpBZ4rYseb6O-CbW2Qt0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:876576669086:android:d271e9857e34785578aa8f",
+        "android_client_info": {
+          "package_name": "mx.itson.edu.practica8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBa7QI2qlF2xzVNpBZ4rYseb6O-CbW2Qt0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
